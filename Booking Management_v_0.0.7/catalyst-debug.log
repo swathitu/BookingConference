@@ -1,0 +1,216 @@
+[debug] [2025-09-22T11:17:38.397Z] : 
+[debug] [2025-09-22T11:17:38.400Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:17:38.401Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\naveen.p\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js deploy
+[debug] [2025-09-22T11:17:38.401Z] : CLI Version:  1.20.2
+[debug] [2025-09-22T11:17:38.401Z] : Platform:     win32
+[debug] [2025-09-22T11:17:38.402Z] : Node Version: v22.15.0
+[debug] [2025-09-22T11:17:38.402Z] : Time:         Mon Sep 22 2025 16:47:38 GMT+0530 (India Standard Time)
+[debug] [2025-09-22T11:17:38.402Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:17:38.402Z] : 
+[debug] [2025-09-22T11:17:38.838Z] : > authorizing via signed-in user option
+[debug] [2025-09-22T11:17:38.839Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.functions.ALL","ZohoCatalyst.webapp.ALL","ZohoCatalyst.appsail.Update"]
+[debug] [2025-09-22T11:17:38.862Z] : > refreshing access token <
+[debug] [2025-09-22T11:17:38.863Z] : >>>> HTTP REQUEST : POST https://accounts.zoho.in/oauth/v2/token 
+<request body omitted>
+
+[debug] [2025-09-22T11:17:39.066Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:17:39 GMT","content-type":"application/json;charset=UTF-8","content-length":"2361","connection":"keep-alive","cache-control":"no-store","x-content-type-options":"nosniff","pragma":"no-cache","x-frame-options":"SAMEORIGIN","vary":"accept-encoding","content-language":"en-US","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:17:39.076Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005 
+
+[debug] [2025-09-22T11:17:39.249Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:17:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:17:39.251Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005/environment 
+
+[debug] [2025-09-22T11:17:39.302Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:17:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[info] [2025-09-22T11:17:39.662Z] : i Plugin : "zcatalyst-cli-plugin-react" is used for client deploy
+[info] [2025-09-22T11:17:39.662Z] : i Building Application...
+[info] [2025-09-22T11:17:46.540Z] : [react-plugin]: Creating an optimized production build...
+[info] [2025-09-22T11:18:18.926Z] : [react-plugin]: Compiled with warnings.
+
+[info] [2025-09-22T11:18:18.927Z] : [react-plugin]: [eslint] 
+src\components\CancelBookings.jsx
+  Line 9:1:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src\index.tsx
+  Line 7:8:  'CancelRedirect' is defined but never used  @typescript-eslint/no-unused-vars
+[info] [2025-09-22T11:18:18.927Z] : [react-plugin]: 
+Search for the keywords to learn more about each warning.
+[info] [2025-09-22T11:18:18.928Z] : [react-plugin]: To ignore, add // eslint-disable-next-line to the line before.
+
+[info] [2025-09-22T11:18:18.928Z] : [react-plugin]: File sizes after gzip:
+
+[info] [2025-09-22T11:18:18.997Z] : [react-plugin]:   121.17 kB (-9.32 kB)  build\static\js\main.1f5722d0.js
+[info] [2025-09-22T11:18:18.998Z] : [react-plugin]:   4.12 kB               build\static\css\main.bd33f5a1.css
+[info] [2025-09-22T11:18:18.998Z] : [react-plugin]:   1.67 kB               build\static\js\453.dffd1005.chunk.js
+[info] [2025-09-22T11:18:18.999Z] : [react-plugin]:  
+[debug] [2025-09-22T11:18:19.844Z] : >>>> HTTP REQUEST : POST https://api.catalyst.zoho.in/baas/v1/project/5388000000092005/webapp 
+
+[debug] [2025-09-22T11:18:21.828Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:18:21 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[info] [2025-09-22T11:18:21.830Z] : 
+[info] [2025-09-22T11:18:21.831Z] : √ client: deploy successful
+[info] [2025-09-22T11:18:21.832Z] : i client: URL => https://bookingapplication-60025231139.development.catalystserverless.in/__catalyst/auth/login
+[info] [2025-09-22T11:18:21.832Z] : 
+[info] [2025-09-22T11:18:21.832Z] : √ Catalyst deploy complete!
+[debug] [2025-09-22T11:18:21.833Z] : NO ERRORS REGISTERED
+[debug] [2025-09-22T11:18:21.834Z] : EXEC ENDED with event: deploy, message: success
+[debug] [2025-09-22T11:18:21.834Z] : TOTAL DURATION OF COMMAND EXEC : 43020
+[debug] [2025-09-22T11:18:21.850Z] : >>>> HTTP REQUEST : POST https://api.catalyst.zoho.in/baas/v1/cli/logs 
+<request body omitted>
+
+[debug] [2025-09-22T11:18:21.903Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:18:21 GMT","content-length":"0","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:20:15.486Z] : 
+[debug] [2025-09-22T11:20:15.490Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:20:15.490Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\naveen.p\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js deploy
+[debug] [2025-09-22T11:20:15.490Z] : CLI Version:  1.20.2
+[debug] [2025-09-22T11:20:15.491Z] : Platform:     win32
+[debug] [2025-09-22T11:20:15.491Z] : Node Version: v22.15.0
+[debug] [2025-09-22T11:20:15.491Z] : Time:         Mon Sep 22 2025 16:50:15 GMT+0530 (India Standard Time)
+[debug] [2025-09-22T11:20:15.492Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:20:15.492Z] : 
+[debug] [2025-09-22T11:20:16.216Z] : > authorizing via signed-in user option
+[debug] [2025-09-22T11:20:16.217Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.functions.ALL","ZohoCatalyst.webapp.ALL","ZohoCatalyst.appsail.Update"]
+[debug] [2025-09-22T11:20:16.231Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005 
+
+[debug] [2025-09-22T11:20:16.404Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:20:16 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:20:16.407Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005/environment 
+
+[debug] [2025-09-22T11:20:16.443Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:20:16 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[info] [2025-09-22T11:20:16.569Z] : i Plugin : "zcatalyst-cli-plugin-react" is used for client deploy
+[info] [2025-09-22T11:20:16.570Z] : i Building Application...
+[info] [2025-09-22T11:20:18.684Z] : [react-plugin]: Creating an optimized production build...
+[info] [2025-09-22T11:20:32.584Z] : [react-plugin]: Compiled successfully.
+
+[info] [2025-09-22T11:20:32.585Z] : [react-plugin]: File sizes after gzip:
+
+[info] [2025-09-22T11:20:32.671Z] : [react-plugin]:   121.17 kB (-1 B)  build\static\js\main.b0da722d.js
+[info] [2025-09-22T11:20:32.672Z] : [react-plugin]:   4.12 kB (+1 B)    build\static\css\main.5d6e4988.css
+[info] [2025-09-22T11:20:32.672Z] : [react-plugin]:   1.67 kB           build\static\js\453.dffd1005.chunk.js
+[info] [2025-09-22T11:20:32.673Z] : [react-plugin]:  
+[debug] [2025-09-22T11:20:33.522Z] : >>>> HTTP REQUEST : POST https://api.catalyst.zoho.in/baas/v1/project/5388000000092005/webapp 
+
+[debug] [2025-09-22T11:20:35.407Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:20:35 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[info] [2025-09-22T11:20:35.410Z] : 
+[info] [2025-09-22T11:20:35.410Z] : √ client: deploy successful
+[info] [2025-09-22T11:20:35.410Z] : i client: URL => https://bookingapplication-60025231139.development.catalystserverless.in/__catalyst/auth/login
+[info] [2025-09-22T11:20:35.411Z] : 
+[info] [2025-09-22T11:20:35.411Z] : √ Catalyst deploy complete!
+[debug] [2025-09-22T11:20:35.411Z] : NO ERRORS REGISTERED
+[debug] [2025-09-22T11:20:35.412Z] : EXEC ENDED with event: deploy, message: success
+[debug] [2025-09-22T11:20:35.412Z] : TOTAL DURATION OF COMMAND EXEC : 19208
+[debug] [2025-09-22T11:20:35.425Z] : >>>> HTTP REQUEST : POST https://api.catalyst.zoho.in/baas/v1/cli/logs 
+<request body omitted>
+
+[debug] [2025-09-22T11:20:35.478Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:20:35 GMT","content-length":"0","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:21:20.718Z] : 
+[debug] [2025-09-22T11:21:20.722Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:21:20.722Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\naveen.p\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2025-09-22T11:21:20.722Z] : CLI Version:  1.20.2
+[debug] [2025-09-22T11:21:20.723Z] : Platform:     win32
+[debug] [2025-09-22T11:21:20.723Z] : Node Version: v22.15.0
+[debug] [2025-09-22T11:21:20.723Z] : Time:         Mon Sep 22 2025 16:51:20 GMT+0530 (India Standard Time)
+[debug] [2025-09-22T11:21:20.723Z] : ----------------------------------------------------------------------
+[debug] [2025-09-22T11:21:20.723Z] : 
+[debug] [2025-09-22T11:21:21.177Z] : > authorizing via signed-in user option
+[debug] [2025-09-22T11:21:21.178Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2025-09-22T11:21:21.194Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005 
+
+[debug] [2025-09-22T11:21:21.343Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:21:21 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:21:21.347Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/5388000000092005/environment 
+
+[debug] [2025-09-22T11:21:21.386Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:21:21 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-09-22T11:21:22.400Z] : No basic functions to add
+[info] [2025-09-22T11:21:25.428Z] : [react-plugin]: Starting the development server...
+
+[info] [2025-09-22T11:21:25.430Z] : 
+[info] [2025-09-22T11:21:25.430Z] : i Client[client]: Plugin : "zcatalyst-cli-plugin-react" is used for client serve
+[info] [2025-09-22T11:21:25.431Z] : 
+[info] [2025-09-22T11:21:27.572Z] : 
+[info] [2025-09-22T11:21:27.573Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2025-09-22T11:21:27.573Z] : i client[client]: http://localhost:3000/app/
+[info] [2025-09-22T11:21:27.573Z] : 
+[info] [2025-09-22T11:21:46.601Z] : [react-plugin]: Compiled with warnings.
+
+[info] [2025-09-22T11:21:46.602Z] : [react-plugin]: [eslint] 
+src\components\CancelBookings.jsx
+  Line 9:1:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src\index.tsx
+  Line 7:8:  'CancelRedirect' is defined but never used  @typescript-eslint/no-unused-vars
+[info] [2025-09-22T11:21:46.602Z] : [react-plugin]: 
+Search for the keywords to learn more about each warning.
+[info] [2025-09-22T11:21:46.602Z] : [react-plugin]: To ignore, add // eslint-disable-next-line to the line before.
+
+[info] [2025-09-22T11:22:01.996Z] : [react-plugin]: Compiling...
+[info] [2025-09-22T11:22:02.737Z] : [react-plugin]: Compiled with warnings.
+
+[info] [2025-09-22T11:22:02.737Z] : [react-plugin]: [eslint] 
+src\components\CancelBookings.jsx
+  Line 9:1:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src\index.tsx
+  Line 7:8:  'CancelRedirect' is defined but never used  @typescript-eslint/no-unused-vars
+[info] [2025-09-22T11:22:02.738Z] : [react-plugin]: 
+Search for the keywords to learn more about each warning.
+[info] [2025-09-22T11:22:02.738Z] : [react-plugin]: To ignore, add // eslint-disable-next-line to the line before.
+
+[info] [2025-09-22T11:22:02.849Z] : [react-plugin]: Files successfully emitted, waiting for typecheck results...
+[info] [2025-09-22T11:22:09.395Z] : [react-plugin]: Compiling...
+[info] [2025-09-22T11:22:09.873Z] : [react-plugin]: Compiled with warnings.
+
+[info] [2025-09-22T11:22:09.873Z] : [react-plugin]: [eslint] 
+src\components\CancelBookings.jsx
+  Line 9:1:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src\index.tsx
+  Line 7:8:  'CancelRedirect' is defined but never used  @typescript-eslint/no-unused-vars
+[info] [2025-09-22T11:22:09.873Z] : [react-plugin]: 
+Search for the keywords to learn more about each warning.
+[info] [2025-09-22T11:22:09.873Z] : [react-plugin]: To ignore, add // eslint-disable-next-line to the line before.
+
+[info] [2025-09-22T11:22:09.981Z] : [react-plugin]: Files successfully emitted, waiting for typecheck results...
+[info] [2025-09-22T11:22:15.991Z] : [react-plugin]: Compiling...
+[info] [2025-09-22T11:22:16.435Z] : [react-plugin]: Compiled with warnings.
+
+[info] [2025-09-22T11:22:16.435Z] : [react-plugin]: [eslint] 
+src\components\CancelBookings.jsx
+  Line 9:1:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src\index.tsx
+  Line 7:8:  'CancelRedirect' is defined but never used  @typescript-eslint/no-unused-vars
+[info] [2025-09-22T11:22:16.435Z] : [react-plugin]: 
+Search for the keywords to learn more about each warning.
+[info] [2025-09-22T11:22:16.436Z] : [react-plugin]: To ignore, add // eslint-disable-next-line to the line before.
+
+[info] [2025-09-22T11:22:16.537Z] : [react-plugin]: Files successfully emitted, waiting for typecheck results...
+[info] [2025-09-22T11:22:31.007Z] : Shutting down server
+[info] [2025-09-22T11:22:31.030Z] : 
+[info] [2025-09-22T11:22:31.032Z] : √ Shutdown complete
+[debug] [2025-09-22T11:22:31.033Z] : NO ERRORS REGISTERED
+[debug] [2025-09-22T11:22:31.034Z] : EXEC ENDED with event: serve, message: success
+[debug] [2025-09-22T11:22:31.034Z] : TOTAL DURATION OF COMMAND EXEC : 69869
+[debug] [2025-09-22T11:22:31.051Z] : >>>> HTTP REQUEST : POST https://api.catalyst.zoho.in/baas/v1/cli/logs 
+<request body omitted>
+
+[debug] [2025-09-22T11:22:31.267Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Mon, 22 Sep 2025 11:22:31 GMT","content-length":"0","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+

@@ -1,0 +1,6 @@
+{
+  "client": {
+    "source": "bookingapplication",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}
